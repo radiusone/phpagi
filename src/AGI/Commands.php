@@ -199,7 +199,7 @@ trait Commands
     {
         $options = implode(',', $options);
 
-        return $this->evaluate('EXEC %s %s', $application, $options);
+        return $this->evaluate("EXEC $application $options");
     }
 
     /**
