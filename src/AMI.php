@@ -15,7 +15,7 @@ use ReflectionUnionType;
  * PHP Asterisk Manager Interface (AMI) client
  *
  * @package PhpAgi
- * @version 3.0
+ * @version 4.0
  * @see https://github.com/welltime/phpagi
  * @see http://phpagi.sourceforge.net/
  * @copyright 2004 - 2010 Matthew Asham <matthew@ochrelabs.com>, David Eder <david@eder.us> and others

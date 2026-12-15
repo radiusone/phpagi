@@ -47,13 +47,17 @@ Installation
 The preferred way to install this extension is through [composer](https://getcomposer.org/download/).
 
 ```bash
-composer require radiusone/phpagi "^3.0"
+composer require radiusone/phpagi "^4.0"
 ```
 
 Files
 -----
 * src/AGI.php          - The AGI class.
+* src/AGI/Commands.php - AGI commands trait.
+* src/AGI/Request.php  - AGI request class.
+* src/AGI/Response.php - AGI response class.
 * src/AMI.php          - The Asterisk Manager class.
+* src/AMI/Actions.php  - AMI actions trait.
 
 * docs/                - README files for the classes.
 
