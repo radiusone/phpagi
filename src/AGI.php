@@ -424,7 +424,7 @@ class AGI
     {
         $options = implode($this->option_delim, $options);
 
-        return $this->evaluate('EXEC %s %s', $application, $options);
+        return $this->evaluate("EXEC $application $options");
     }
 
     /**
